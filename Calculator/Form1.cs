@@ -31,6 +31,7 @@ namespace Calculator
         private void btnPercentage_Click(object sender, EventArgs e)
         {
 
+
         }
 
 
@@ -292,6 +293,8 @@ namespace Calculator
         private void btnSign_Click(object sender, EventArgs e)
         {
             textLcd2.Text = (double.Parse(textLcd2.Text) * -1).ToString();
+
+            
         }
 
         private void operation(string opr)
