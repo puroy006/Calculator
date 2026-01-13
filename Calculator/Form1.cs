@@ -316,7 +316,7 @@ namespace Calculator
                     
                     break;
 
-
+                // KUPAL KABA HAHAHAHAHAHHA GAGO
             }
         }
     }
